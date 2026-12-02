@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad · SmartActions</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-ink: #115e59;
+      --warn-bg: #fef3c7;
+      --warn-ink: #92400e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: rgba(45, 212, 191, 0.14);
+        --accent-ink: #5eead4;
+        --warn-bg: rgba(245, 158, 11, 0.14);
+        --warn-ink: #fcd34d;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: grid;
+      place-items: center;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      line-height: 1.25;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 16px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0b1120;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent-ink);
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .note {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      margin-top: 10px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-badge" aria-hidden="true">SA</div>
+        <div>
+          <h1 id="page-title">Política de Privacidad — SmartActions</h1>
+          <p class="subtitle" id="page-subtitle">Última actualización: 2 de diciembre de 2026 · Paquete: <code>com.smartactions</code></p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ESPAÑOL -->
+    <main id="content-es">
+      <section class="card">
+        <span class="pill">Resumen ejecutivo</span>
+        <h2>1. Compromiso de privacidad y almacenamiento local</h2>
+        <p>
+          <strong>SmartActions</strong> es una aplicación de automatización para Android diseñada bajo un principio de
+          privacidad local (<em>local-first</em>). Todas tus reglas Wi-Fi y Bluetooth, horarios de controles, macros,
+          coordenadas grabadas, plantillas visuales e historial de actividad se almacenan únicamente en la base de
+          datos interna de tu dispositivo.
+        </p>
+        <ul>
+          <li>No vendemos ni alquilamos tus datos personales a terceros.</li>
+          <li>No mostramos publicidad ni integramos SDKs de analítica o rastreo de terceros.</li>
+          <li>No creamos cuentas de usuario ni subimos tus reglas o macros a servidores externos.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Uso de la API AccessibilityService (Accesibilidad)</h2>
+        <p>
+          Algunas funciones principales de SmartActions requieren que actives manualmente el servicio
+          <strong>«SmartActions · Macros y Controles»</strong> en los Ajustes de Accesibilidad de Android.
+          Esta API se utiliza exclusivamente para:
+        </p>
+        <ul>
+          <li>Ejecutar las secuencias de toques, deslizamientos, pellizcos, entrada de texto y acciones globales del sistema (Atrás, Pantalla de inicio, Apps recientes, Bloquear teléfono) dentro de las macros configuradas por ti.</li>
+          <li>Localizar elementos o textos en pantalla cuando una macro así lo solicita.</li>
+          <li>Grabar coordenadas de pantalla mientras tienes activa la barra flotante de grabación.</li>
+          <li>En <strong>Modo Juego</strong>, capturar temporalmente el fotograma en memoria local (RAM) para ubicar el botón visual correspondiente mediante comparación de imagen dentro del propio teléfono.</li>
+          <li>Conmutar controles del sistema cuando una regla por horario lo requiere.</li>
+        </ul>
+        <p>
+          <strong>Garantía de no recopilación:</strong> SmartActions <strong>NO</strong> lee ni registra contraseñas,
+          mensajes privados ni datos bancarios, y <strong>NUNCA</strong> transmite capturas ni el contenido de tu pantalla
+          fuera de tu dispositivo mediante el servicio de Accesibilidad. Puedes desactivar este permiso en cualquier momento
+          desde los Ajustes de Android.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Permisos de Ubicación, Bluetooth y Notificaciones</h2>
+        <ul>
+          <li>
+            <strong>Ubicación (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>):</strong>
+            Android exige permiso de ubicación para permitir que una app consulte el nombre (SSID) de la red Wi-Fi a la
+            que está conectado el teléfono. SmartActions utiliza este permiso únicamente en primer plano o mientras el
+            monitoreo de reglas está habilitado para comparar el nombre de red Wi-Fi con tus reglas. No recopilamos
+            coordenadas GPS, no creamos historiales de ubicación ni enviamos datos de ubicación fuera del dispositivo.
+          </li>
+          <li>
+            <strong>Bluetooth (<code>BLUETOOTH_SCAN</code> / <code>BLUETOOTH_CONNECT</code>):</strong>
+            Se usa exclusivamente para leer los nombres de dispositivos Bluetooth emparejados o cercanos y aplicar el
+            perfil de sonido correspondiente. El permiso de escaneo está declarado con el indicador
+            <code>neverForLocation</code>.
+          </li>
+          <li>
+            <strong>Acceso a «No molestar» (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong>
+            Necesario en Android para cambiar entre Normal, Vibración y Silencio total según tus reglas.
+          </li>
+          <li>
+            <strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong>
+            Se usan para mantener activo el servicio en segundo plano, mostrar avisos opcionales al cambiar de perfil y
+            recordarte desbloquear el teléfono cuando una macro programada vence con pantalla bloqueada.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Función opcional «Enviar comentarios»</h2>
+        <p>
+          Los únicos datos que pueden salir de tu dispositivo ocurren si abres voluntariamente
+          <strong>Menú ⋮ → Enviar comentarios</strong> y pulsas <strong>Enviar</strong>:
+        </p>
+        <ul>
+          <li>El asunto y la descripción del error o sugerencia que escribas manualmente.</li>
+          <li>Las capturas de pantalla que selecciones explícitamente mediante el selector oficial de fotos de Android (sin acceso amplio a tu galería).</li>
+          <li>De forma opcional (si dejas marcada la casilla), información técnica básica: modelo del dispositivo, versión de Android y versión de SmartActions.</li>
+        </ul>
+        <p>
+          Esta información se transmite de forma cifrada (HTTPS) al buzón de soporte del desarrollador únicamente para
+          diagnosticar errores y mejorar la aplicación.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Control, retención y eliminación de datos</h2>
+        <ul>
+          <li><strong>En tu teléfono:</strong> Puedes eliminar reglas, horarios, macros o el historial completo desde la propia app, o borrar todos los datos locales desinstalando SmartActions.</li>
+          <li><strong>Reportes enviados:</strong> Si enviaste un comentario y deseas que se elimine del buzón de soporte, escríbenos al correo de contacto indicando la fecha aproximada o asunto del reporte.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Privacidad de menores</h2>
+        <p>
+          SmartActions es una utilidad de automatización general y no está dirigida a menores de 13 años ni recopila
+          intencionadamente información personal de menores.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Contacto del desarrollador</h2>
+        <p>
+          Si tienes preguntas sobre esta Política de Privacidad, solicitudes de eliminación de reportes o consultas sobre
+          permisos, puedes escribir a:
+        </p>
+        <p><strong>Correo de soporte:</strong> <code id="contact-email-es">elias.mjm@gmail.com</code></p>
+        <div class="note">
+          <strong>Nota antes de publicar:</strong> Reemplaza <code>elias.mjm@gmail.com</code> arriba y en la sección en inglés por el mismo correo de soporte que registrarás en Google Play Console, y elimina este recuadro amarillo antes de subir el archivo.
+        </div>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" hidden>
+      <section class="card">
+        <span class="pill">Summary</span>
+        <h2>1. Privacy commitment &amp; local-first storage</h2>
+        <p>
+          <strong>SmartActions</strong> is an Android automation utility built around local-first processing. All of
+          your Wi-Fi and Bluetooth sound rules, device control schedules, macros, recorded coordinates, local visual
+          button templates, and activity logs are stored strictly in your device's internal database.
+        </p>
+        <ul>
+          <li>We do not sell or rent personal data to third parties.</li>
+          <li>We do not display ads or embed third-party analytics or tracking SDKs.</li>
+          <li>We do not require user accounts or upload your rules or macros to external servers.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. AccessibilityService API usage</h2>
+        <p>
+          Core automation features in SmartActions require you to manually enable
+          <strong>"SmartActions · Macros &amp; Controls"</strong> in Android Accessibility Settings. This API is used
+          solely to:
+        </p>
+        <ul>
+          <li>Dispatch user-configured taps, swipes, pinches, text input, and global navigation actions (Back, Home, Recent apps, Lock screen) when executing your macros.</li>
+          <li>Locate matching UI labels when a macro step targets on-screen text.</li>
+          <li>Capture gesture coordinates while the floating touch recorder overlay is active.</li>
+          <li>In <strong>Game Mode</strong>, briefly read frames locally in device memory (RAM) to match visual buttons on screen without sending imagery anywhere.</li>
+          <li>Toggle supported system settings when triggered by a timed schedule.</li>
+        </ul>
+        <p>
+          <strong>No hidden collection:</strong> SmartActions does <strong>NOT</strong> harvest passwords, private
+          messages, or financial data, and <strong>NEVER</strong> transmits screen content off your device via the
+          Accessibility Service. You can disable this permission at any time in Android Settings.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Location, Bluetooth &amp; Notifications permissions</h2>
+        <ul>
+          <li>
+            <strong>Location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>):</strong>
+            Android requires Location permission in order for apps to read the connected Wi-Fi network name (SSID).
+            SmartActions uses this solely while active or while rule monitoring is enabled to match Wi-Fi SSIDs against
+            your rules. We do not collect GPS coordinates, build location histories, or send location data off-device.
+          </li>
+          <li>
+            <strong>Bluetooth (<code>BLUETOOTH_SCAN</code> / <code>BLUETOOTH_CONNECT</code>):</strong>
+            Used strictly to identify paired or nearby Bluetooth accessory names and switch sound profiles accordingly.
+            Scanning is declared with <code>neverForLocation</code>.
+          </li>
+          <li>
+            <strong>Do Not Disturb Access (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong>
+            Required by Android to switch between Normal, Vibrate, and Silent profiles automatically.
+          </li>
+          <li>
+            <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong>
+            Used to keep background monitoring reliable, post optional sound-change alerts, and notify you to unlock
+            your screen when a scheduled macro is due.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Optional "Send feedback" feature</h2>
+        <p>
+          Data leaves your device only if you voluntarily open <strong>Menu ⋮ → Send feedback</strong> and press
+          <strong>Send</strong>:
+        </p>
+        <ul>
+          <li>The subject and bug report or suggestion message you write.</li>
+          <li>Screenshots you explicitly select through Android's zero-permission Photo Picker.</li>
+          <li>Optionally (only when checked), basic diagnostic metadata: device model, Android OS version, and SmartActions app version.</li>
+        </ul>
+        <p>
+          This report is transmitted over HTTPS solely to the developer support inbox to diagnose issues and improve the app.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Your control, retention &amp; data deletion</h2>
+        <ul>
+          <li><strong>On your device:</strong> Delete individual rules, schedules, macros, or logs inside the app at any time, or uninstall SmartActions to wipe all local storage.</li>
+          <li><strong>Submitted feedback:</strong> To request deletion of a previously submitted feedback email or screenshot, contact us using the support email below.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Children's privacy</h2>
+        <p>
+          SmartActions is a general productivity utility and is not directed to children under 13, nor do we knowingly
+          collect personal data from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Developer contact</h2>
+        <p>
+          For questions regarding this Privacy Policy, permission usage, or data deletion requests, contact:
+        </p>
+        <p><strong>Support email:</strong> <code id="contact-email-en">elias.mjm@gmail.com</code></p>
+        <div class="note">
+          <strong>Pre-publish note:</strong> Replace <code>elias.mjm@gmail.com</code> above and in the Spanish section with the developer email listed on Google Play Console, and remove this yellow reminder box before publishing.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      SmartActions · Android Automation Utility · <span id="footer-copy">Privacidad local primero</span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.documentElement.lang = lang;
+      document.getElementById('content-es').hidden = isEn;
+      document.getElementById('content-en').hidden = !isEn;
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('page-title').textContent = isEn
+        ? 'Privacy Policy — SmartActions'
+        : 'Política de Privacidad — SmartActions';
+      document.getElementById('page-subtitle').innerHTML = isEn
+        ? 'Last updated: December 2, 2026 · Package: <code>com.smartactions</code>'
+        : 'Última actualización: 2 de diciembre de 2026 · Paquete: <code>com.smartactions</code>';
+      document.getElementById('footer-copy').textContent = isEn
+        ? 'Local-first privacy by design'
+        : 'Privacidad local primero';
+      document.title = isEn
+        ? 'Privacy Policy · SmartActions'
+        : 'Política de Privacidad · SmartActions';
+    }
+
+    if (navigator.language && navigator.language.toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
